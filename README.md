@@ -1,3 +1,13 @@
+# Maintenance status   
+
+**I’ve stopped maintaining `vector_tile_renderer` and `vector_map_tiles`.**
+
+For vector maps in your existing `flutter_map` app, take a look at [`flutter_mapigrade`](https://pub.dev/packages/flutter_mapigrade). It provides a GPU-rendered base layer and supports Flutter widget overlays.
+
+If you depend on `vector_tile_renderer` and need changes, consider maintaining a fork.
+
+Thanks to everyone who has used `vector_tile_renderer` and `vector_map_tiles`, reported issues, or contributed fixes.
+
 # vector_tile_renderer
 
 A vector tile renderer for use in creating map tile images or writing to a canvas.
